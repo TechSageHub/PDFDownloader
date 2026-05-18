@@ -1,0 +1,14 @@
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\obj\Debug\net8.0\AutomatedPdfDownloader.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\obj\Debug\net8.0\AutomatedPdfDownloader.AssemblyInfoInputs.cache
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\obj\Debug\net8.0\AutomatedPdfDownloader.AssemblyInfo.cs
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\obj\Debug\net8.0\AutomatedPdfDownloader.csproj.CoreCompileInputs.cache
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\bin\Debug\net8.0\AutomatedPdfDownloader.exe
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\bin\Debug\net8.0\AutomatedPdfDownloader.deps.json
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\bin\Debug\net8.0\AutomatedPdfDownloader.runtimeconfig.json
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\bin\Debug\net8.0\AutomatedPdfDownloader.dll
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\bin\Debug\net8.0\AutomatedPdfDownloader.pdb
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\obj\Debug\net8.0\AutomatedPdfDownloader.dll
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\obj\Debug\net8.0\refint\AutomatedPdfDownloader.dll
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\obj\Debug\net8.0\AutomatedPdfDownloader.pdb
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\obj\Debug\net8.0\AutomatedPdfDownloader.genruntimeconfig.cache
+C:\Users\Abdul Mannan\OneDrive\Desktop\PDFDownloader\obj\Debug\net8.0\ref\AutomatedPdfDownloader.dll
